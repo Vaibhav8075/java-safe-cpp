@@ -1,5 +1,7 @@
 # Java-Safe C++ (jscpp)
 
+[![CI](https://github.com/Vaibhav8075/java-safe-cpp/actions/workflows/ci.yml/badge.svg)](https://github.com/Vaibhav8075/java-safe-cpp/actions/workflows/ci.yml)
+
 A compiler and stack-based virtual machine for a small, memory-safe subset of C++. Programs are
 compiled to a custom bytecode, and the compiler inserts the checks that make the classic C++
 memory bugs impossible: null dereferences, out-of-bounds indexing, leaks and dangling pointers
